@@ -25,8 +25,8 @@ The page starts with two cards and shows up to three. It adds up the totals, and
 You need Node.js and [Yarn 1](https://classic.yarnpkg.com/).
 
 ```sh
-git clone https://github.com/pengpal/GoodDeal-Project.git
-cd GoodDeal-Project
+git clone https://github.com/pengpal/good-deal.git
+cd good-deal
 yarn install
 NODE_OPTIONS=--openssl-legacy-provider yarn start
 ```
