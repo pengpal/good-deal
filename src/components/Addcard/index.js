@@ -1,7 +1,7 @@
 import React from "react";
 
 import { makeStyles } from "@material-ui/core/styles";
-import Card from "@material-ui/core/card";
+import Card from "@material-ui/core/Card";
 import AddIcon from "@material-ui/icons/Add";
 import { Grid, CardActionArea, CardContent } from "@material-ui/core";
 
