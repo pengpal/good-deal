@@ -1,186 +1,46 @@
-<!--
-*** Thanks for checking out this README Template. If you have a suggestion that would
-*** make this better, please fork the repo and create a pull request or simply open
-*** an issue with the tag "enhancement".
-*** Thanks again! Now go create something AMAZING! :D
--->
+# GoodDeal
 
-<!-- PROJECT SHIELDS -->
-<!--
-*** I'm using markdown "reference style" links for readability.
-*** Reference links are enclosed in brackets [ ] instead of parentheses ( ).
-*** See the bottom of this document for the declaration of the reference variables
-*** for contributors-url, forks-url, etc. This is an optional, concise syntax you may use.
-*** https://www.markdownguide.org/basic-syntax/#reference-style-links
--->
+A web page for comparing what the same item really costs at different shops, after discounts, shipping and freebies. Five of us built it in 2019.
 
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![MIT License][license-shield]][license-url]
+[Try it](https://psit-gooddeal.firebaseapp.com/) or [watch the demo video](https://www.youtube.com/watch?v=3QBNH6m6Ctc).
 
-<!-- PROJECT LOGO -->
-<br />
-<p align="center">
-  <a href="https://github.com/pengpal/GoodDeal-Project">
-    <img src="https://raw.githubusercontent.com/othneildrew/Best-README-Template/master/images/logo.png" alt="Logo" width="80" height="80">
-  </a>
+<img src="img/1576522078513.jpg" alt="Two shop cards side by side with an add button" width="640">
 
-  <h3 align="center">GoodDeal-Project
-</h3>
+## How it works
 
-  <p align="center">
-   put your price and get best choice 
-    <br />
-    <a href="https://psit-gooddeal.firebaseapp.com/"><strong>View Website demo »</strong></a>
-    <br />
-    <br />
-    <a href="https://github.com/pengpal/GoodDeal-Project">Explore The Doc</a>
-    ·
-    <a href="https://github.com/pengpal/GoodDeal-Project/issues">Report Bug</a>
-    ·
-    <a href="https://github.com/pengpal/GoodDeal-Project/issues">Request Feature</a>
-  </p>
-</p>
+Each shop gets a card. Fill it in and the total updates as you type.
 
-<!-- TABLE OF CONTENTS -->
+| Field | What to enter |
+| --- | --- |
+| Name | The shop |
+| Cost | Price of the item |
+| Discount | Amount off, in baht or percent |
+| Shipping | Delivery fee |
+| Premium | Value of any free gift, which is taken off the total |
 
-## Table of Contents
+The page starts with two cards and shows up to three. It adds up the totals, and you pick the shop.
 
-- [About the Project](#about-the-project)
-  - [Problem](#Problem)
-  - [Solution](#Solution)
-  - [Built With](#built-with)
-- [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Installation](#installation)
-- [Design](#design)
-- [Usage](#usage)
-- [Contributing](#contributing)
-- [License](#license)
-- [Contact](#contact)
+## Run it
 
-<!-- ABOUT THE PROJECT -->
-
-# About The Project
-
-[![Product Name Screen Shot][product-screenshot]](https://raw.githubusercontent.com/pengpal/GoodDeal-Project/master/img/1576522078513.jpg)
-
-## Good Deals คือ เว็บสำหรับเปรียบเทียบราคาสินค้าต่างๆ ที่เราสามารถใส่ค่าเองได้เพื่อที่จะได้รู้ว่าอะไรคือ ตัวเลือกที่ดีที่สุด
-
-### Problem
-
-- เวลาที่เราต้องการซื้อสินค้าบางอย่างแล้วไม่ทราบว่าร้านไหนราคาถูกกว่าหรือซื้อแล้วคุ้มค่ากว่ากัน ทำให้หลาย ๆ ครั้งที่ซื้อสินค้า อาจจะได้สินค้าที่ราคาแพงกว่า หรือไม่คุ้มค่าตามที่ควรเป็น
-
-* โดยปกติเราทำการคิดคำนวณความคุ้มค่าด้วยตนเองอาจทำให้เกิดความผิดพลาดหรือล่าช้า
-
-### Solution
-
-- สร้าง web application เพื่อคำนวณความคุ้มค่าของราคาสินค้าจากแต่ละร้าน และแสดงให้ผู้ใช้งานดูเพื่อประกอบการตัดสินใจในการเลือกซื้อสินค้า
-
-### Built With
-
-- [React](https://reactjs.org/)
-- [Material UI](https://material-ui.com/)
-- [firebase](https://firebase.google.com/)
-
-<!-- GETTING STARTED -->
-
-# Getting Started
-
-### Prerequisites
-
-- npm
-
-```sh
-npm install npm@latest -g
-```
-
-- yarn
-
-```sh
-choco install yarn
-```
-
-### Installation
-
-1. Clone the repo
+You need Node.js and [Yarn 1](https://classic.yarnpkg.com/).
 
 ```sh
 git clone https://github.com/pengpal/GoodDeal-Project.git
+cd GoodDeal-Project
+yarn install
+NODE_OPTIONS=--openssl-legacy-provider yarn start
 ```
 
-2. Install NPM packages
+The project uses a 2019 version of Create React App, so newer Node versions need that `NODE_OPTIONS` setting. On Windows, set it as an environment variable first.
 
-```sh
-npm install
-```
+## Built with
 
-3. Run Web Server
+React, Material UI and Firebase Hosting.
 
-```sh
-npm run start
-```
+## Team
 
-<!-- USAGE EXAMPLES -->
+[@pengpal](https://github.com/pengpal), [@momaynoy](https://github.com/momaynoy), [@DevJubjang](https://github.com/DevJubjang), [@ChulalakU](https://github.com/ChulalakU), [@lanzelotx](https://github.com/lanzelotx)
 
-## Design
+## License
 
-[![Product Name Screen Shot][design-screenshot]](https://raw.githubusercontent.com/pengpal/GoodDeal-Project/master/img/S__5062662.jpg)
-[![Product Name Screen Shot][design-card-screenshot]](https://raw.githubusercontent.com/pengpal/GoodDeal-Project/master/img/S__5062660.jpg)
-
-## Usage
-
-- กรอกข้อมูลสินค้าลงตามฟอร์มที่กำหนด ระบบจะทำการคำนวณและแสดงราคารวมของสินค้าออกมาให้ผู้ใช้ดูเพื่อประกอบการตัดสินใจในการเลือกซื้อสินค้า
-
-<!-- Link youtube -->
-
-## Video
-
-- [GoodDeal-Project](https://www.youtube.com/watch?v=3QBNH6m6Ctc&feature=youtu.be)
-
-<!-- CONTRIBUTING -->
-
-## Contributing
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-<!-- LICENSE -->
-
-<!-- CONTACT -->
-
-## Contact
-
-[@momaynoy](https://github.com/momaynoy)
-
-[@DevJubjang](https://github.com/DevJubjang)
-
-[@ChulalakU](https://github.com/ChulalakU)
-
-[@pengpal](https://github.com/pengpal)
-
-[@lanzelotx](https://github.com/lanzelotx)
-
-<!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-
-[contributors-shield]: https://img.shields.io/github/contributors/pengpal/GoodDeal-Project.svg?style=flat-square
-[contributors-url]: https://github.com/pengpal/GoodDeal-Project/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/pengpal/GoodDeal-Project.svg?style=flat-square
-[forks-url]: https://github.com/pengpal/GoodDeal-Project/network/members
-[stars-shield]: https://img.shields.io/github/stars/pengpal/GoodDeal-Project.svg?style=flat-square
-[stars-url]: https://github.com/pengpal/GoodDeal-Project/stargazers
-[issues-shield]: https://img.shields.io/github/issues/pengpal/GoodDeal-Project.svg?style=flat-square
-[issues-url]: https://github.com/pengpal/GoodDeal-Project/issues
-[license-shield]: https://img.shields.io/github/license/pengpal/GoodDeal-Project.svg?style=flat-square
-[license-url]: https://github.com/pengpal/GoodDeal-Project/blob/master/LICENSE.txt
-[linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=flat-square&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/in/othneildrew
-[product-screenshot]: https://raw.githubusercontent.com/pengpal/GoodDeal-Project/master/img/1576522078513.jpg
-[design-screenshot]: https://raw.githubusercontent.com/pengpal/GoodDeal-Project/master/img/S__5062662.jpg
-[design-card-screenshot]: https://raw.githubusercontent.com/pengpal/GoodDeal-Project/master/img/S__5062660.jpg
+[MIT](LICENSE)
