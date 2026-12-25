@@ -1,12 +1,20 @@
+<div align="center">
+
+<img src="public/favicon.svg" alt="" width="112">
+
 # GoodDeal
+
+Put in your prices and get the best choice.
 
 `React 16` `Material UI 4` `Firebase Hosting`
 
-Put in your prices and get the best choice. It's hard to tell which shop is really cheaper after discounts, shipping and free gifts, and working it out by hand is slow and easy to get wrong. This page does the sums. Five of us built it in 2019.
-
 [Live site](https://psit-gooddeal.firebaseapp.com/) · [Demo video](https://www.youtube.com/watch?v=3QBNH6m6Ctc)
 
+</div>
+
 <img src="preview.png" alt="Two shops side by side: the online shop costs 590 baht but comes to 630, the corner shop costs 620 but comes to 540" width="100%">
+
+It's hard to tell which shop is really cheaper after discounts, shipping and free gifts, and working it out by hand is slow and easy to get wrong. This page does the sums. Five of us built it in 2019.
 
 ## Quick start
 
