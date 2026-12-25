@@ -39,7 +39,7 @@ React, Material UI and Firebase Hosting.
 
 ## Team
 
-[@pengpal](https://github.com/pengpal), [@momaynoy](https://github.com/momaynoy), [@DevJubjang](https://github.com/DevJubjang), [@cchulalak](https://github.com/cchulalak), [@lanzelotx](https://github.com/lanzelotx)
+[@pengpal](https://github.com/pengpal), [@momaynoy](https://github.com/momaynoy), [@DevJubjang](https://github.com/DevJubjang), [@chayanpx](https://github.com/chayanpx), [@lanzelotx](https://github.com/lanzelotx)
 
 ## License
 
